@@ -1,0 +1,7 @@
+{
+  "name": "ubisoft",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "react-vite"
+}
