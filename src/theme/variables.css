@@ -1,2 +1,328 @@
-/* For information on how to create your own theme, please refer to:
-http://ionicframework.com/docs/theming/ */
+:root {
+  /** primary **/
+  --ion-color-primary: #0091F2;
+  --ion-color-primary-rgb: 0, 145, 242;
+  --ion-color-primary-contrast: #ffffff;
+  --ion-color-primary-contrast-rgb: 255, 255, 255;
+  --ion-color-primary-shade: #0080d5;
+  --ion-color-primary-tint: #1a9cf3;
+
+  /** secondary **/
+  --ion-color-secondary: #3dc2ff;
+  --ion-color-secondary-rgb: 61, 194, 255;
+  --ion-color-secondary-contrast: #ffffff;
+  --ion-color-secondary-contrast-rgb: 255, 255, 255;
+  --ion-color-secondary-shade: #36abe0;
+  --ion-color-secondary-tint: #50c8ff;
+
+  /** tertiary **/
+  --ion-color-tertiary: #5260ff;
+  --ion-color-tertiary-rgb: 82, 96, 255;
+  --ion-color-tertiary-contrast: #ffffff;
+  --ion-color-tertiary-contrast-rgb: 255, 255, 255;
+  --ion-color-tertiary-shade: #4854e0;
+  --ion-color-tertiary-tint: #6370ff;
+
+  /** success **/
+  --ion-color-success: #2dd36f;
+  --ion-color-success-rgb: 45, 211, 111;
+  --ion-color-success-contrast: #ffffff;
+  --ion-color-success-contrast-rgb: 255, 255, 255;
+  --ion-color-success-shade: #28ba62;
+  --ion-color-success-tint: #42d77d;
+
+  /** warning **/
+  --ion-color-warning: #ffc409;
+  --ion-color-warning-rgb: 255, 196, 9;
+  --ion-color-warning-contrast: #000000;
+  --ion-color-warning-contrast-rgb: 0, 0, 0;
+  --ion-color-warning-shade: #e0ac08;
+  --ion-color-warning-tint: #ffca22;
+
+  /** danger **/
+  --ion-color-danger: #eb445a;
+  --ion-color-danger-rgb: 235, 68, 90;
+  --ion-color-danger-contrast: #ffffff;
+  --ion-color-danger-contrast-rgb: 255, 255, 255;
+  --ion-color-danger-shade: #cf3c4f;
+  --ion-color-danger-tint: #ed576b;
+
+  /** dark **/
+  --ion-color-dark: #222428;
+  --ion-color-dark-rgb: 34, 36, 40;
+  --ion-color-dark-contrast: #ffffff;
+  --ion-color-dark-contrast-rgb: 255, 255, 255;
+  --ion-color-dark-shade: #1e2023;
+  --ion-color-dark-tint: #383a3e;
+
+  /** medium **/
+  --ion-color-medium: #92949c;
+  --ion-color-medium-rgb: 146, 148, 156;
+  --ion-color-medium-contrast: #ffffff;
+  --ion-color-medium-contrast-rgb: 255, 255, 255;
+  --ion-color-medium-shade: #808289;
+  --ion-color-medium-tint: #9d9fa6;
+
+  /** light **/
+  --ion-color-light: #f4f5f8;
+  --ion-color-light-rgb: 244, 245, 248;
+  --ion-color-light-contrast: #000000;
+  --ion-color-light-contrast-rgb: 0, 0, 0;
+  --ion-color-light-shade: #d7d8da;
+  --ion-color-light-tint: #f5f6f9;
+}
+
+/* ========================================
+   LIGHT MODE - Optimized Color Palette
+   ======================================== */
+body:not(.dark) {
+  /* Base colors */
+  --ion-background-color: #f8f9fa;
+  --ion-background-color-rgb: 248, 249, 250;
+  --ion-text-color: #1a1a1a;
+  --ion-text-color-rgb: 26, 26, 26;
+
+  /* Ionic color steps - Light mode optimized */
+  --ion-color-step-50: #ffffff;
+  --ion-color-step-100: #f5f6f7;
+  --ion-color-step-150: #ebedef;
+  --ion-color-step-200: #e1e4e6;
+  --ion-color-step-250: #d7dbde;
+  --ion-color-step-300: #cdd2d6;
+  --ion-color-step-350: #c3c9ce;
+  --ion-color-step-400: #b9c0c6;
+  --ion-color-step-450: #afb7be;
+  --ion-color-step-500: #a5aeb6;
+  --ion-color-step-550: #9ba5ae;
+  --ion-color-step-600: #919ca6;
+  --ion-color-step-650: #87939e;
+  --ion-color-step-700: #7d8a96;
+  --ion-color-step-750: #73818e;
+  --ion-color-step-800: #697886;
+  --ion-color-step-850: #5f6f7e;
+  --ion-color-step-900: #556676;
+  --ion-color-step-950: #4b5d6e;
+
+  /* Custom app colors for light mode */
+  --ubisoft-blue: #0091F2;
+  --ubisoft-blue-light: #e6f4ff;
+  --ubisoft-blue-hover: #0080d5;
+
+  --card-bg: #ffffff;
+  --card-border: #e1e4e6;
+  --card-shadow: rgba(0, 0, 0, 0.08);
+
+  --input-bg: #ffffff;
+  --input-border: #d7dbde;
+  --input-focus: #0091F2;
+
+  --text-primary: #1a1a1a;
+  --text-secondary: #5f6f7e;
+  --text-tertiary: #919ca6;
+
+  --success-bg: #e8f5e9;
+  --success-text: #2e7d32;
+  --warning-bg: #fff3e0;
+  --warning-text: #f57c00;
+  --error-bg: #ffebee;
+  --error-text: #c62828;
+  --info-bg: #e3f2fd;
+  --info-text: #1976d2;
+}
+
+/* ========================================
+   DARK MODE - Original Palette
+   ======================================== */
+body.dark {
+  /* Base colors */
+  --ion-background-color: #0e0e0e;
+  --ion-background-color-rgb: 14, 14, 14;
+  --ion-text-color: #f5f5f5;
+  --ion-text-color-rgb: 245, 245, 245;
+
+  /* Ionic color steps - Dark mode */
+  --ion-color-step-50: #1a1a1a;
+  --ion-color-step-100: #262626;
+  --ion-color-step-150: #333333;
+  --ion-color-step-200: #404040;
+  --ion-color-step-250: #4d4d4d;
+  --ion-color-step-300: #595959;
+  --ion-color-step-350: #666666;
+  --ion-color-step-400: #737373;
+  --ion-color-step-450: #808080;
+  --ion-color-step-500: #8c8c8c;
+  --ion-color-step-550: #999999;
+  --ion-color-step-600: #a6a6a6;
+  --ion-color-step-650: #b3b3b3;
+  --ion-color-step-700: #bfbfbf;
+  --ion-color-step-750: #cccccc;
+  --ion-color-step-800: #d9d9d9;
+  --ion-color-step-850: #e6e6e6;
+  --ion-color-step-900: #f2f2f2;
+  --ion-color-step-950: #ffffff;
+
+  /* Custom app colors for dark mode */
+  --ubisoft-blue: #0091F2;
+  --ubisoft-blue-light: #1a2a3a;
+  --ubisoft-blue-hover: #1a9cf3;
+
+  --card-bg: #1a1a1a;
+  --card-border: #333333;
+  --card-shadow: rgba(0, 0, 0, 0.3);
+
+  --input-bg: #262626;
+  --input-border: #404040;
+  --input-focus: #0091F2;
+
+  --text-primary: #f5f5f5;
+  --text-secondary: #b3b3b3;
+  --text-tertiary: #808080;
+
+  --success-bg: #1b3a1f;
+  --success-text: #66bb6a;
+  --warning-bg: #3a2e1b;
+  --warning-text: #ffa726;
+  --error-bg: #3a1b1f;
+  --error-text: #ef5350;
+  --info-bg: #1b2a3a;
+  --info-text: #42a5f5;
+}
+
+/* ========================================
+   CUSTOM UBISOFT CLASSES
+   ======================================== */
+
+/* Backgrounds */
+.bg-ubisoft-dark {
+  background-color: var(--ion-background-color);
+  transition: background-color 0.3s ease;
+}
+
+.bg-ubisoft-card {
+  background-color: var(--card-bg);
+  border-color: var(--card-border);
+  box-shadow: 0 2px 8px var(--card-shadow);
+  transition: all 0.3s ease;
+}
+
+/* Text colors */
+.text-ubisoft-blue {
+  color: var(--ubisoft-blue);
+}
+
+.text-primary {
+  color: var(--text-primary);
+}
+
+.text-secondary {
+  color: var(--text-secondary);
+}
+
+.text-tertiary {
+  color: var(--text-tertiary);
+}
+
+/* Ionic overrides */
+.--background-ubisoft-dark {
+  --background: var(--ion-background-color);
+}
+
+.--background-transparent {
+  --background: transparent;
+}
+
+/* Light mode specific overrides */
+body:not(.dark) .bg-ubisoft-card {
+  background: linear-gradient(135deg, #ffffff 0%, #f8f9fa 100%);
+  border: 1px solid var(--card-border);
+}
+
+body:not(.dark) ion-toolbar {
+  --background: #ffffff;
+  --color: var(--text-primary);
+  border-bottom: 1px solid var(--card-border);
+}
+
+body:not(.dark) ion-tab-bar {
+  --background: #ffffff;
+  --color: var(--text-secondary);
+  border-top: 1px solid var(--card-border);
+  box-shadow: 0 -2px 8px rgba(0, 0, 0, 0.05);
+}
+
+body:not(.dark) ion-tab-button {
+  --color: var(--text-secondary);
+  --color-selected: var(--ubisoft-blue);
+}
+
+/* Dark mode specific overrides */
+body.dark ion-toolbar {
+  --background: #0e0e0e;
+  --color: #f5f5f5;
+  border-bottom: 1px solid #333333;
+}
+
+body.dark ion-tab-bar {
+  --background: #1a1a1a;
+  --color: #b3b3b3;
+  border-top: 1px solid #333333;
+}
+
+body.dark ion-tab-button {
+  --color: #b3b3b3;
+  --color-selected: #0091F2;
+}
+
+/* Input fields */
+body:not(.dark) input,
+body:not(.dark) textarea,
+body:not(.dark) select {
+  background-color: var(--input-bg);
+  border-color: var(--input-border);
+  color: var(--text-primary);
+}
+
+body:not(.dark) input:focus,
+body:not(.dark) textarea:focus,
+body:not(.dark) select:focus {
+  border-color: var(--input-focus);
+  box-shadow: 0 0 0 3px rgba(0, 145, 242, 0.1);
+}
+
+/* Buttons in light mode */
+body:not(.dark) button:not(.bg-gradient-to-r):not(.bg-white):not(.bg-ubisoft-blue):not(.bg-green-500):not(.bg-red-600):not(.bg-gray-700) {
+  background-color: var(--card-bg);
+  color: var(--text-primary);
+  border-color: var(--card-border);
+}
+
+body:not(.dark) button:hover:not(:disabled) {
+  background-color: var(--ubisoft-blue-light);
+  border-color: var(--ubisoft-blue);
+}
+
+/* Status badges in light mode */
+body:not(.dark) .bg-green-500\/20 {
+  background-color: var(--success-bg);
+  color: var(--success-text);
+}
+
+body:not(.dark) .bg-yellow-500\/20 {
+  background-color: var(--warning-bg);
+  color: var(--warning-text);
+}
+
+body:not(.dark) .bg-red-500\/20 {
+  background-color: var(--error-bg);
+  color: var(--error-text);
+}
+
+body:not(.dark) .bg-blue-500\/20 {
+  background-color: var(--info-bg);
+  color: var(--info-text);
+}
+
+/* Smooth transitions */
+* {
+  transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease;
+}
